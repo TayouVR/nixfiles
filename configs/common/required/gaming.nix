@@ -78,6 +78,7 @@
       mindustry
       #zeroad # depended on ancient SpiderMonkey dep, removed from nixpkgs
       vintagestory
+      local.gof2remake
 
       # Modding
       owmods-gui

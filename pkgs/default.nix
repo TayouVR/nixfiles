@@ -43,6 +43,7 @@
           });
           sablenext = pkgs.callPackage ./sable {};
           unitypackage_extractor = pkgs.callPackage ./unitypackage_extractor {};
+          gof2remake = pkgs.callPackage ./gof2remake {};
           # give unity a lower priority so it doesn't lag as much
           unityhub = pkgs.unityhub.overrideAttrs (old: {
             postInstall = (old.postInstall or "") + ''
