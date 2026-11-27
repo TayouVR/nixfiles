@@ -2,6 +2,7 @@
   lib,
   config,
   pkgs,
+  inputs',
   ...
 }:
 let
@@ -36,6 +37,8 @@ in
     environment.systemPackages = with pkgs; [
 #      ollamaPackage
       opencode-desktop
+      claude-desktop
+      # inputs'.codex-desktop.packages.default # build fails
     ];
   };
 }

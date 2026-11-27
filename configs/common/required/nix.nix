@@ -9,7 +9,7 @@
 
 let
   inherit (lib) mkOption types;
-  inherit (inputs) nixpkgs-xr sonora;
+  inherit (inputs) nixpkgs-xr sonora claude-desktop;
 
   cfg = config.tayouflake.nix;
 in
@@ -36,6 +36,7 @@ in
       self.overlays.default
       nixpkgs-xr.overlays.default
       sonora.overlays.default
+      claude-desktop.overlays.default
     ];
     nixpkgs.config.allowUnfree = true;
 
