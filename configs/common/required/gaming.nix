@@ -99,6 +99,8 @@
       ruffle            # flash games
       scummvm           # tons of random stuff?
       dosbox
+      pcsx2       # PS2
+      rpcs3 # PS3
       # TODO: install EKA2L1 https://github.com/EKA2L1/EKA2L1
       # TODO: install freej2me https://github.com/hex007/freej2me
 
