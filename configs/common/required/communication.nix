@@ -61,6 +61,7 @@ in
 
       # File sharing
       localsend
+      rquickshare
     ];
 
     networking.firewall = {
