@@ -96,7 +96,7 @@
       sonora
 
       # video editing
-      #openshot-qt # broken 2026-10-31
+      openshot-qt
       shotcut
       kdePackages.kdenlive
 

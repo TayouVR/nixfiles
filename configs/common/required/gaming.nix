@@ -44,7 +44,7 @@
 
       # Game launchers
       prismlauncher
-      # modrinth-app
+      modrinth-app
       lutris
       rare
       minigalaxy

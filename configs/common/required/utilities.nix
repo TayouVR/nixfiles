@@ -41,7 +41,7 @@
       lolcat
 
       # appimages
-      # gearlever
+      gearlever
 #      fuse3
 #      webkitgtk_4_1 # for tauri
 #      harfbuzz
@@ -73,7 +73,7 @@
       corectrl
 
       tailscale
-      sweethome3d.application
+      sweethome3d
 
       # 3D printing
       cura-appimage

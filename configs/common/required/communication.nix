@@ -32,7 +32,7 @@ in
       firefox
       chromium
       kdePackages.falkon
-      # ladybird # broken
+      ladybird
       servo
       tor-browser
 

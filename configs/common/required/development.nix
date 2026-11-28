@@ -141,6 +141,11 @@
     nixpkgs.config.permittedInsecurePackages = [
       "dotnet-sdk-6.0.428"
       "dotnet-runtime-6.0.36"
+
+      # java CVE-2026-111497; see https://github.com/NixOS/nixpkgs/issues/590447
+      "rider-2026.2.4"
+      "clion-2026.2.4.1"
+
     ];
   };
 }
