@@ -54,6 +54,7 @@
       kdePackages.union
       fsearch
       qview
+      kdePackages.kompare
 
       # terminals
       kitty
