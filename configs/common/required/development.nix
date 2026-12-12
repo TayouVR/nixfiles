@@ -10,16 +10,15 @@
     # Development-related packages
     environment.systemPackages = with pkgs; [
       # JetBrains IDEs
-      jetbrains.rider
-      jetbrains.clion
-      jetbrains.goland
-      jetbrains.webstorm
-      jetbrains.rust-rover
-      jetbrains.idea
-      jetbrains.pycharm
-      jetbrains-toolbox # for fleet primarily, and any other jb app without native package
+      rider
+      clion
+      goland
+      webstorm
+      rust-rover
+      intellij-idea
+      pycharm
 
-      #zed-editor
+      zed-editor
 
       # Programming languages and tools
       gcc

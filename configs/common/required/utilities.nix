@@ -35,6 +35,7 @@
       # System information and monitoring
       fastfetch
       hyfetch
+      nvtop
 
       # Fun utilities
       sl
@@ -116,14 +117,7 @@
       # benchmark/stress tests
       furmark
       unigine-heaven
-    ] ++
-    (if (config.tayouflake.graphics.driver == "amd") then
-      [nvtopPackages.amd]
-    else if (config.tayouflake.graphics.driver == "nvidia") then
-      [nvtopPackages.nvidia]
-    else
-      []
-    );
+    ];
 
     programs.appimage = {
       enable = true;

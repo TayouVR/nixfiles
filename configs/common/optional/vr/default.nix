@@ -7,7 +7,7 @@
     ./vrchat.nix
     ./wayvr/wayvr.nix
 
-    ./stardust.nix
+    # ./stardust.nix # not using it right now
     ./monado.nix
     ./openvr.nix
   ];

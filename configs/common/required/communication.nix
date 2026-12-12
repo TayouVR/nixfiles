@@ -50,7 +50,7 @@ in
       telegram-desktop
       jami
       cinny-desktop
-      sable # fork of cinny
+      sable
       local.sablenext
       #kdePackages.neochat # - build failure because of olm dependency
       element-desktop
