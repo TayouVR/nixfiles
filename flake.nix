@@ -41,7 +41,6 @@
 
     sonora.url = "github:sonorahq/sonora";
     claude-desktop.url = "github:tomsch/claude-desktop-nix";
-    codex-desktop.url = "github:benwbooth/codex-desktop-nix";
   };
 
 

@@ -2,7 +2,6 @@
   lib,
   config,
   pkgs,
-  inputs',
   ...
 }:
 let
@@ -38,7 +37,6 @@ in
 #      ollamaPackage
       opencode-desktop
       claude-desktop
-      # inputs'.codex-desktop.packages.default # build fails
     ];
   };
 }
