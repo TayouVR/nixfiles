@@ -434,6 +434,26 @@
         "type": "github"
       }
     },
+    "openhouse": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796849911,
+        "narHash": "sha256-/qesjmmvSAHbxLEt/s3HyG9zxI5zXUf7F1nnA41+4YY=",
+        "owner": "YusufOzmen01",
+        "repo": "openhouse",
+        "rev": "6ed3c7afd2fe1a61986474920433fd603ac51f83",
+        "type": "github"
+      },
+      "original": {
+        "owner": "YusufOzmen01",
+        "repo": "openhouse",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
         "claude-desktop": "claude-desktop",
@@ -445,6 +465,7 @@
         "nixos-hardware": "nixos-hardware",
         "nixpkgs": "nixpkgs_5",
         "nixpkgs-xr": "nixpkgs-xr",
+        "openhouse": "openhouse",
         "sonora": "sonora",
         "watchman-pairing-assistant": "watchman-pairing-assistant"
       }

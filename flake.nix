@@ -29,6 +29,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    openhouse = {
+      url = "github:YusufOzmen01/openhouse";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     miband-heartrate = {
       url = "github:TayouVR/miband-heartrate-osc/refactor";
 #      inputs.nixpkgs.follows = "nixpkgs";

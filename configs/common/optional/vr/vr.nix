@@ -8,7 +8,12 @@
 {
   imports = [
     inputs.nixpkgs-xr.nixosModules.nixpkgs-xr
+    inputs.openhouse.nixosModules.default
   ];
+
+  # openhouse: open source replacement for SteamVR's lighthouse driver.
+  # After rebuilding, run `openhouse-installer` to install the driver into SteamVR.
+  programs.openhouse.enable = true;
 
   # Enable envision program
   # programs.envision.enable = true; # is marked as broken, and I don't use it anyway
