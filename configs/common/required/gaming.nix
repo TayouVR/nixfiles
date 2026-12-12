@@ -79,6 +79,12 @@
       #zeroad # depended on ancient SpiderMonkey dep, removed from nixpkgs
       vintagestory
       local.gof2remake
+      runelite
+      bolt-launcher
+      kdePackages.bomber
+      kdePackages.granatier
+      kdePackages.kapman
+      kdePackages.kbounce
 
       # Modding
       owmods-gui
