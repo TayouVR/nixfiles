@@ -22,6 +22,6 @@
     ./nixld.nix
     ./ai.nix
 
-    ./gtk3-nocsd.nix
+    # ./gtk3-nocsd.nix
   ];
 }
