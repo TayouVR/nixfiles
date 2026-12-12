@@ -36,13 +36,16 @@
           sablenext = pkgs.callPackage ./sable {};
           unitypackage_extractor = pkgs.callPackage ./unitypackage_extractor {};
           gof2remake = pkgs.callPackage ./gof2remake {};
-          # give unity a lower priority so it doesn't lag as much
+          # give unity a lower priority so it doesn't lag as much, and preload
+          # the unity-popup-fix shim so hub-launched editors inherit LD_PRELOAD
+          # and get their popup windows fixed (miscategorized by KWin)
           unityhub = pkgs.unityhub.overrideAttrs (old: {
             postInstall = (old.postInstall or "") + ''
               mkdir -p $out/bin
               rm -f $out/bin/unityhub
               cat > $out/bin/unityhub <<EOF
               #!${pkgs.runtimeShell}
+              export LD_PRELOAD="${inputs'.unity-popup-fix.packages.unity-popupfix}/lib/unity-popupfix.so\''${LD_PRELOAD:+:\$LD_PRELOAD}"
               exec systemd-run --scope --slice=user-background.slice \
                 nice -n 10 $out/opt/unityhub/unityhub "\$@"
               EOF

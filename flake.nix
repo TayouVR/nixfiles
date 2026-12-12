@@ -41,6 +41,11 @@
 
     sonora.url = "github:sonorahq/sonora";
     claude-desktop.url = "github:tomsch/claude-desktop-nix";
+
+    unity-popup-fix = {
+      url = "github:TayouVR/unity-popup-fix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
 
