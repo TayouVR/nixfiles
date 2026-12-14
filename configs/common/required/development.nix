@@ -126,7 +126,7 @@
           desktopFile = pkgs.makeDesktopItem {
             name = "jetbrains-rider";
             desktopName = "Rider";
-            exec = "\"${pkgs.jetbrains.rider}/bin/rider\"";
+            exec = "\"${pkgs.rider}/bin/rider\"";
             icon = "rider";
             type = "Application";
             # Don't show desktop icon in search or run launcher
