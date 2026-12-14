@@ -37,6 +37,7 @@ in
 #      ollamaPackage
       opencode-desktop
       claude-desktop
+      omp
     ];
   };
 }
