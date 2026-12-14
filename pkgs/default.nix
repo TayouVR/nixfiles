@@ -36,6 +36,7 @@
           sablenext = pkgs.callPackage ./sable {};
           unitypackage_extractor = pkgs.callPackage ./unitypackage_extractor {};
           gof2remake = pkgs.callPackage ./gof2remake {};
+          proton-gotofinal = pkgs.callPackage ./proton-gotofinal/package.nix {};
           # give unity a lower priority so it doesn't lag as much, and preload
           # the unity-popup-fix shim so hub-launched editors inherit LD_PRELOAD
           # and get their popup windows fixed (miscategorized by KWin)

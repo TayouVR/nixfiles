@@ -24,9 +24,10 @@
     hrtf = true
   '';
 
-  programs.steam.extraCompatPackages = [
-    pkgs.proton-ge-rtsp-bin
-    pkgs.proton-ge-bin
+  programs.steam.extraCompatPackages = with pkgs; [
+    proton-rtsp-bin
+    proton-ge-bin
+    local.proton-gotofinal
   ];
 
   environment.systemPackages = with pkgs; [
