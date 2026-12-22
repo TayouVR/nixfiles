@@ -123,6 +123,7 @@
 
       sumo
       optiland # optics/lens simulation suite
+      pureref
     ];
 
 
