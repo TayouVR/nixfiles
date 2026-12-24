@@ -30,11 +30,11 @@
       nix-conf = "$EDITOR $FLAKE_DIR/flake.nix";
 
       # Replace ls with eza
-      ls = "${pkgs.eza} --color=always --group-directories-first --icons=always"; # preferred listing
-      la = "${pkgs.eza} -a --color=always --group-directories-first --icons=always";  # all files and dirs
-      ll = "${pkgs.eza} -al --color=always --group-directories-first --icons=always";  # long format
-      lt = "${pkgs.eza} -aT --color=always --group-directories-first --icons=always"; # tree listing
-      "l." = "${pkgs.eza} -a | grep -e '^\.'";                                 # show only dotfiles
+      ls = "${lib.getExe pkgs.eza} --color=always --group-directories-first --icons=always"; # preferred listing
+      la = "${lib.getExe pkgs.eza} -a --color=always --group-directories-first --icons=always";  # all files and dirs
+      ll = "${lib.getExe pkgs.eza} -al --color=always --group-directories-first --icons=always";  # long format
+      lt = "${lib.getExe pkgs.eza} -aT --color=always --group-directories-first --icons=always"; # tree listing
+      "l." = "${lib.getExe pkgs.eza} -a | grep -e '^\.'";                                 # show only dotfiles
     };
 
     histSize = 10000;
